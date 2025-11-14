@@ -1,0 +1,16 @@
+
+{% extends 'base.html' %}
+
+{% block content %}
+
+<section class="product-detail">
+    <img src="{{ url_for('static', filename='Samsung.jpg') }}" alt="Samsung Galaxy S23">
+    <h2> {{ product.name }} </h2>
+    <p><strong>Narxi:</strong> {{ product.price }} so‘m</p>
+    <p><strong>Xotira:</strong> {{ product.memory }} GB</p>
+    <p><strong>Protsessor:</strong> {{ product.protsessor }} </p>
+    <p><strong>Kamera:</strong> {{ product.camera }} </p>
+    <p><strong>Displey:</strong> {{ product.displey }} </p>
+</section>
+
+{% endblock %}

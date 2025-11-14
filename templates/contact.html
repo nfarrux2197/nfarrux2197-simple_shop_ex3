@@ -1,0 +1,21 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<section class="form-section">
+    <h2>Biz bilan bog‘laning</h2>
+    <form>
+        <label>Ismingiz:</label>
+        <input type="text" required>
+
+        <label>Email:</label>
+        <input type="email" required>
+
+        <label>Xabaringiz:</label>
+        <textarea rows="5" required></textarea>
+
+        <button type="submit">Yuborish</button>
+    </form>
+</section>
+
+{% endblock %}

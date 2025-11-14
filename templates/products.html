@@ -1,0 +1,24 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<section class="product-list">
+    <h2>Smartfonlar</h2>
+    {% if products %}
+        {% for product in products %}
+            <div class="product-card">
+                <a href="{{ url_for('product_detail', id=product.id) }}">
+                    <img src="{{ product.image }}" alt="iPhone 14">
+                </a>
+                <h3>{{ product.name }}</h3>
+                <p><strong>Narxi:</strong> {{ product.price }} so‘m</p>
+                <p><strong>Xarakteristikasi:</strong> {{ product.description }} </p>
+            </div>
+        {% endfor %}
+    {% else %}
+        <p>Hozircha mahsulot yo'q</p>
+    {% endif %}
+
+</section>
+
+{% endblock %}
